@@ -1,7 +1,4 @@
-
-
 Accessibility means that we need to make the product usable for people who...
-
     have impaired vision
         colourblindness
         large system fonts
